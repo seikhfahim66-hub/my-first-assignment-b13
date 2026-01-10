@@ -487,14 +487,11 @@
 }
 
 
-.cta-note {
-  mar
-
 
 .banner {
   position: relative;
   height: 560px;
-  background: url("banner-bg.jpg") center/cover no-repeat;
+  background: url(./assets/hero-bg.png) center/cover no-repeat;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -587,4 +584,5 @@
 .btn-secondary:hover {
   background: rgba(255, 255, 255, 0.15);
 }
+
 
